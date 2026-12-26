@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb/YiJiaYiDeSi/cat-on-shoes-entry/rank.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb)
 [![reward](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb/YiJiaYiDeSi/cat-on-shoes-entry/reward.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb)
 
-When the cat claims your shoes as a bed, punctuality loses by law.
+When the cat claims your shoes as its bed, punctuality loses by law.
 
 Contest page: https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb
 
